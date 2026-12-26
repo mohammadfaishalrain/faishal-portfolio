@@ -4,7 +4,7 @@ export const profile = {
   email: 'mohammadfaishal112@gmail.com',
   phone: '+9779708686670',
   socials: {
-    LinkedIn: 'Mohammad Faishal Rain',
+    LinkedIn: 'https://www.linkedin.com/search/results/people/?keywords=Mohammad%20Faishal%20Rain',
     GitHub: 'https://github.com/mohammadfaishalrain',
     Facebook: 'https://www.facebook.com/share/1ALyRi9UTZ/?mibextid=wwXIfr',
     Instagram: 'https://www.instagram.com/mohammadfaishalrain1?jplx=MWp0eXo2czF5M2hxZw%3D%3D&utm_source=qr',
