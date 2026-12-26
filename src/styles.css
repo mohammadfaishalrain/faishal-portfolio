@@ -64,7 +64,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .section{padding-block:90px;border-top:1px solid var(--border)}
 .section-heading{margin-bottom:32px}
 .section-heading h2{font-size:clamp(32px,3.5vw,44px);line-height:1.13;letter-spacing:-.05em;margin:12px 0 0;font-weight:750}
-.section-heading p{margin:10px 0 0;max-width:590px}
+.section-heading p{margin:10px auto 0;max-width:590px;text-align:center}
 .section-index{color:#a5a6ff}
 .eyebrow-line{background:#4a5270;width:18px}
 .about-section>.container>.section-heading{text-align:center;margin:0 auto 52px}
