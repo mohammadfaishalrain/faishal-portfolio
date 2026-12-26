@@ -57,7 +57,7 @@ function About(){
       <div className="student-card" aria-label="Information technology engineering student at NCIT"><span className="student-initials">IT</span><strong>Engineering Student · NCIT</strong></div>
       <div className="about-copy">
         <p className="about-text">I am a <strong>Bachelor of Engineering in Information Technology (BEIT)</strong> student at <strong>NCIT College</strong> and a dedicated <strong>Full Stack Developer</strong> with a strong passion for building modern, scalable, and high-performance web applications.</p>
-        <p className="about-text">I specialize in developing seamless user experiences while working across frontend and backend technologies, including React.js, Node.js, Express.js, and databases. I bring a problem-solving mindset, a commitment to clean and efficient code, and a continuous drive to explore emerging technologies.</p>
+        <p className="about-text">I specialize in developing seamless user experiences while working across frontend and backend technologies, including <strong>React.js, Node.js, Express.js, and databases</strong>. I bring a problem-solving mindset, a commitment to clean and efficient code, and a continuous drive to explore emerging technologies.</p>
         <p className="about-text">I am focused on turning innovative ideas into practical digital solutions and continuously growing as a professional software engineer.</p>
         <div className="about-highlights"><span><MapPin size={17}/> Nepal</span><span><GraduationCap size={18}/> BEIT · NCIT</span><span><Code2 size={17}/> Web &amp; Software Development</span></div>
       </div>
