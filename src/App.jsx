@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Menu, X, FileDown, ArrowUpRight, ArrowRight, Code2, LayoutTemplate, Server, Database, Terminal, Cloud, Layers3, Github, Linkedin, Facebook, Instagram, Youtube, Mail, Phone, ExternalLink, Send, Check, ChevronUp, MessageCircle, MapPin } from 'lucide-react';
+import { Menu, X, FileDown, ArrowUpRight, ArrowRight, Code2, LayoutTemplate, Server, Database, Terminal, Cloud, Layers3, Github, Linkedin, Facebook, Instagram, Youtube, Mail, Phone, ExternalLink, Send, Check, ChevronUp, MessageCircle, MapPin, GraduationCap } from 'lucide-react';
 import { profile, skills, projects } from './data';
-import { AboutArt } from './components/Art';
 import { ProfilePortrait } from './components/ProfilePortrait';
 import { ProjectArt } from './components/ProjectArt';
 import { TechBadge } from './components/TechBadge';
@@ -38,7 +37,7 @@ function Navbar(){
   </div></header>
 }
 function SectionHeading({index,label,title,description}){
-  return <div className="section-heading"><div className="eyebrow"><span className="section-index">{index}</span><span className="eyebrow-line"/>{label}</div><h2>{title}</h2>{description&&<p>{description}</p>}</div>
+  return <div className="section-heading"><div className="eyebrow">{index&&<span className="section-index">{index}</span>}<span className="eyebrow-line"/>{label}</div><h2>{title}</h2>{description&&<p>{description}</p>}</div>
 }
 function Hero(){
   return <section className="hero container" id="home"><div className="hero-copy">
@@ -52,11 +51,17 @@ function Hero(){
   </div><ProfilePortrait/></section>
 }
 function About(){
-  return <section className="section about-section" id="about"><div className="container about-grid">
-    <div><SectionHeading index="01" label="INTRODUCTION" title="About Me"/>
-    <p className="about-text">I'm a Full Stack Developer passionate about building modern, scalable, and user-friendly web applications. I enjoy working across frontend and backend technologies, solving problems, and learning modern software development practices.</p>
-    <a className="text-link" href="#skills">Explore my skills <ArrowRight size={16}/></a></div>
-    <AboutArt/>
+  return <section className="section about-section" id="about"><div className="container">
+    <SectionHeading label="GET TO KNOW ME" title="About Me" description="A little introduction about my journey and interests"/>
+    <div className="about-grid">
+      <div className="student-card" aria-label="Information technology engineering student at NCIT"><span className="student-initials">IT</span><strong>Engineering Student · NCIT</strong></div>
+      <div className="about-copy">
+        <p className="about-text">I am a <strong>Bachelor of Engineering in Information Technology (BEIT)</strong> student at <strong>NCIT College</strong> and a dedicated <strong>Full Stack Developer</strong> with a strong passion for building modern, scalable, and high-performance web applications.</p>
+        <p className="about-text">I specialize in developing seamless user experiences while working across frontend and backend technologies, including React.js, Node.js, Express.js, and databases. I bring a problem-solving mindset, a commitment to clean and efficient code, and a continuous drive to explore emerging technologies.</p>
+        <p className="about-text">I am focused on turning innovative ideas into practical digital solutions and continuously growing as a professional software engineer.</p>
+        <div className="about-highlights"><span><MapPin size={17}/> Nepal</span><span><GraduationCap size={18}/> BEIT · NCIT</span><span><Code2 size={17}/> Web &amp; Software Development</span></div>
+      </div>
+    </div>
   </div></section>
 }
 function Skills(){

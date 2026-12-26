@@ -67,9 +67,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .section-heading p{margin:10px 0 0;max-width:590px}
 .section-index{color:#a5a6ff}
 .eyebrow-line{background:#4a5270;width:18px}
-.about-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:64px}
-.about-grid .section-heading{margin-bottom:16px}
-.about-text{margin:0 0 20px;max-width:620px}
+.about-section>.container>.section-heading{text-align:center;margin:0 auto 52px}
+.about-section>.container>.section-heading .eyebrow{justify-content:center}
+.about-grid{display:grid;grid-template-columns:.9fr 1.4fr;align-items:center;gap:56px}
+.about-text{margin:0 0 16px;max-width:none}
+.about-text strong{color:var(--text);font-weight:650}
+.student-card{min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;border:1px solid #7252c8;border-radius:18px;background:linear-gradient(135deg,#28214b,#17172c 75%);box-shadow:inset 0 1px #ffffff12,0 18px 48px #0003}
+.student-initials{font-size:72px;line-height:1;font-weight:750;letter-spacing:-.07em;color:#b69aff}
+.student-card strong{font-size:15px;color:#e6defa}
+.about-copy{min-width:0}
+.about-highlights{display:flex;flex-wrap:wrap;gap:12px 24px;margin-top:24px;color:#d8d0e8}
+.about-highlights span{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.about-highlights svg{color:#b69aff;flex-shrink:0}
 .text-link{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:14px;font-weight:600}
 .text-link:hover{color:#a5f3fc}
 .about-art{border:1px solid var(--border);border-radius:14px;background:linear-gradient(135deg,#151d33,#101725);padding:24px;position:relative;overflow:hidden}
@@ -185,7 +194,7 @@ footer small{color:var(--muted);font-size:12px}
   .hero-art{max-width:520px;width:100%}
   .section{padding-block:48px}
   .section-heading{margin-bottom:24px}
-  .about-art{max-width:520px}
+  .student-card{min-height:200px;max-width:520px;width:100%;margin:auto}
   .project-info p{min-height:0}
   .footer-inner{align-items:flex-start;flex-direction:column}
   .footer-right{width:100%}
