@@ -52,7 +52,7 @@ function Hero(){
 }
 function About(){
   return <section className="section about-section" id="about"><div className="container">
-    <SectionHeading label="GET TO KNOW ME" title="About Me" description="A little introduction about my journey and interests"/>
+    <SectionHeading index="01" label="GET TO KNOW ME" title="About Me" description="A little introduction about my journey and interests"/>
     <div className="about-grid">
       <div className="student-card" aria-label="Information technology engineering student at NCIT"><span className="student-initials">IT</span><strong>Engineering Student · NCIT</strong></div>
       <div className="about-copy">
@@ -115,7 +115,7 @@ function Contact(){
     setSent(true);
   }
   return <section className="section contact-section" id="contact"><div className="container contact-grid">
-    <div><SectionHeading index="05" label="GET IN TOUCH" title="Let's Build Something Together." description="Have an idea or opportunity? Let's connect and create something meaningful."/>
+    <div><SectionHeading label="GET IN TOUCH" title="Let's Build Something Together." description="Have an idea or opportunity? Let's connect and create something meaningful."/>
     <div className="contact-details">
       {profile.email&&<a href={'mailto:'+profile.email}><span><Mail size={18}/></span>{profile.email}<ArrowUpRight size={15}/></a>}
       {profile.phone&&<a href={'tel:'+profile.phone}><span><Phone size={18}/></span>{profile.phone}<ArrowUpRight size={15}/></a>}
