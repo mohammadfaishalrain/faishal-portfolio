@@ -141,8 +141,8 @@ h3{margin:0;font-size:19px;letter-spacing:-.025em}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
 .contact-grid .section-heading{margin-bottom:22px}
 .contact-details{display:grid;gap:12px;margin-bottom:22px}
-.contact-details a{display:flex;align-items:center;gap:10px;font-size:14px;color:#cbd5e1;overflow-wrap:anywhere}
-.contact-details a>span{width:34px;height:34px;flex-shrink:0}
+.contact-details a,.contact-details .location-item{display:flex;align-items:center;gap:10px;font-size:14px;color:#cbd5e1;overflow-wrap:anywhere}
+.contact-details a>span,.contact-details .location-item>span{width:34px;height:34px;flex-shrink:0;display:grid;place-items:center;border-radius:10px;background:#8b5cf722;color:#b69aff}
 .socials{display:flex;gap:10px;flex-wrap:wrap}
 .socials a,.socials span{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
 .socials .social-empty{opacity:.8}

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Menu, X, FileDown, ArrowUpRight, ArrowRight, Code2, LayoutTemplate, Server, Database, Terminal, Cloud, Layers3, Github, Linkedin, Facebook, Instagram, Youtube, Mail, Phone, ExternalLink, Send, Check, ChevronUp, MessageCircle } from 'lucide-react';
+import { Menu, X, FileDown, ArrowUpRight, ArrowRight, Code2, LayoutTemplate, Server, Database, Terminal, Cloud, Layers3, Github, Linkedin, Facebook, Instagram, Youtube, Mail, Phone, ExternalLink, Send, Check, ChevronUp, MessageCircle, MapPin } from 'lucide-react';
 import { profile, skills, projects } from './data';
 import { AboutArt } from './components/Art';
 import { ProfilePortrait } from './components/ProfilePortrait';
@@ -114,6 +114,7 @@ function Contact(){
     <div className="contact-details">
       {profile.email&&<a href={'mailto:'+profile.email}><span><Mail size={18}/></span>{profile.email}<ArrowUpRight size={15}/></a>}
       {profile.phone&&<a href={'tel:'+profile.phone}><span><Phone size={18}/></span>{profile.phone}<ArrowUpRight size={15}/></a>}
+      {profile.location&&<div className="location-item"><span><MapPin size={18}/></span>{profile.location}</div>}
     </div><SocialLinks/></div>
     <form className="contact-form" onSubmit={submit}>
       <div className="form-row"><label>Name<input name="name" placeholder="Your name" required autoComplete="name"/></label><label>Email<input name="email" type="email" placeholder="you@example.com" required autoComplete="email"/></label></div>
