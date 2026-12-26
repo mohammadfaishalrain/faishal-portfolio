@@ -202,6 +202,22 @@ footer small{color:var(--muted);font-size:12px}
 .tech-badge{display:inline-flex;align-items:center;gap:6px}
 .tech-badge svg{color:#a5a6ff;flex-shrink:0}
 
+.certificates-section{background:radial-gradient(ellipse at 50% 0%,#a855f71a 0,transparent 62%)}
+.certificates-section .section-heading{text-align:center;max-width:760px;margin-inline:auto;margin-bottom:34px}
+.certificates-section .section-heading .eyebrow{justify-content:center;color:#b69aff}
+.certificates-section .section-heading h2{font-size:clamp(32px,5vw,48px)}
+.certificates-section .section-heading p{font-size:18px}
+.certificates-grid{max-width:720px;margin:0 auto}
+.certificate-card{display:flex;align-items:center;gap:20px;padding:24px;border:1px solid var(--border);border-radius:14px;background:linear-gradient(135deg,#171426,#111827 70%);transition:transform .2s ease,border-color .2s ease}
+.certificate-card:hover{transform:translateY(-3px);border-color:#8b5cf6}
+.certificate-mark{width:58px;height:58px;flex:0 0 auto;display:grid;place-items:center;border-radius:16px;background:#8b5cf620;color:#b69aff;border:1px solid #8b5cf644}
+.certificate-copy{min-width:0;flex:1}
+.certificate-label{font:11px Consolas,monospace;letter-spacing:.1em;color:#b69aff}
+.certificate-copy h3{margin:6px 0;font-size:19px}
+.certificate-copy p{margin:0;color:var(--muted);font-size:14px}
+.certificate-link{width:42px;height:42px;flex:0 0 auto;display:grid;place-items:center;border:1px solid var(--border);border-radius:10px;color:var(--text)}
+.certificate-link:hover{background:#8b5cf722;color:#c9b5ff}
+
 .profile-portrait{margin:0;overflow:hidden;border:1px solid #34415a;border-radius:14px;background:var(--card);box-shadow:0 16px 45px #0003;min-width:0}
 .portrait-image{aspect-ratio:1/1;overflow:hidden;background:#263244}
 .portrait-image img{display:block;width:100%;height:100%;object-fit:cover}

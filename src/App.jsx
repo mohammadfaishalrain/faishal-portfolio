@@ -5,9 +5,10 @@ import { AboutArt } from './components/Art';
 import { ProfilePortrait } from './components/ProfilePortrait';
 import { ProjectArt } from './components/ProjectArt';
 import { TechBadge } from './components/TechBadge';
+import { CredlyBadge } from './components/certificates/CredlyBadge';
 import './styles.css';
 
-const sections=[['home','Home'],['about','About'],['skills','Skills'],['projects','Projects'],['contact','Contact']];
+const sections=[['home','Home'],['about','About'],['skills','Skills'],['certificates','Certificates'],['projects','Projects'],['contact','Contact']];
 const skillIcons={layout:LayoutTemplate,server:Server,code:Code2,database:Database,terminal:Terminal,cloud:Cloud};
 const socialIcons={LinkedIn:Linkedin,GitHub:Github,Facebook:Facebook,Instagram:Instagram,YouTube:Youtube,WhatsApp:MessageCircle};
 
@@ -85,6 +86,12 @@ function Projects(){
     <div className="projects-grid">{projects.map(p=><ProjectCard key={p.number} project={p}/>)}</div>
   </div></section>
 }
+function Certificates(){
+  return <section className="section certificates-section" id="certificates"><div className="container">
+    <SectionHeading index="03" label="LEARNING MILESTONES" title="Certificates & Achievements" description="Training and credentials from my learning journey"/>
+    <div className="certificates-grid"><CredlyBadge/></div>
+  </div></section>
+}
 function SocialLinks({compact=false}){
   return <div className={compact?'socials compact':'socials'}>{Object.entries(profile.socials).map(([name,url])=>{
     const Icon=socialIcons[name];
@@ -122,6 +129,6 @@ function Footer(){
     <div className="footer-right"><SocialLinks compact/><a className="back-top" href="#home" aria-label="Back to top"><ChevronUp size={19}/></a></div>
   </div></footer>
 }
-export default function App(){return <><Navbar/><main><Hero/><About/><Skills/><Projects/><Contact/></main><Footer/></>}
+export default function App(){return <><Navbar/><main><Hero/><About/><Skills/><Certificates/><Projects/><Contact/></main><Footer/></>}
 
 
