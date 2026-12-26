@@ -69,6 +69,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .eyebrow-line{background:#4a5270;width:18px}
 .about-section>.container>.section-heading{text-align:center;margin:0 auto 52px}
 .about-section>.container>.section-heading .eyebrow{justify-content:center}
+.about-section>.container>.section-heading p{text-align:center;margin-inline:auto}
 .about-grid{display:grid;grid-template-columns:.9fr 1.4fr;align-items:center;gap:56px}
 .about-text{margin:0 0 16px;max-width:none}
 .about-text strong{color:var(--text);font-weight:650}
