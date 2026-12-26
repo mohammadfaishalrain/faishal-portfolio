@@ -68,6 +68,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .skills-section .section-heading{text-align:center}
 .skills-section .section-heading .eyebrow{justify-content:center}
 .skills-section .section-heading p{margin-inline:auto;text-align:center}
+.projects-section .section-heading{text-align:center}
+.projects-section .section-heading .eyebrow{justify-content:center}
+.projects-section .section-heading p{margin-inline:auto;text-align:center}
 .section-index{color:#a5a6ff}
 .eyebrow-line{background:#4a5270;width:18px}
 .about-section>.container>.section-heading{text-align:center;margin:0 auto 52px}

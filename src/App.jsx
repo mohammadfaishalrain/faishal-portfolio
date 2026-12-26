@@ -86,7 +86,7 @@ function ProjectCard({project:p}){
   </article>
 }
 function Projects(){
-  return <section className="section" id="projects"><div className="container">
+  return <section className="section projects-section" id="projects"><div className="container">
     <SectionHeading index="04" label="WHAT I'VE CREATED" title="My Projects" description="A few projects that represent my learning and development journey"/>
     <div className="projects-grid">{projects.map(p=><ProjectCard key={p.number} project={p}/>)}</div>
   </div></section>
