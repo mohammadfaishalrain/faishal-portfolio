@@ -26,26 +26,6 @@ export const skills = [
 export const projects = [
   {
     number: '01',
-    title: 'Smart College Management System',
-    description: 'A centralized platform for student records, attendance, courses, examinations, and college administration.',
-    tags: ['React.js', 'Node.js', 'SQL'],
-    type: 'college',
-    status: 'Concept',
-    github: '',
-    demo: '',
-  },
-  {
-    number: '02',
-    title: 'College Placement & Internship Portal',
-    description: 'A platform that connects students with internship and job opportunities, featuring applications, company profiles, and recruitment management.',
-    tags: ['React.js', 'Express.js', 'NoSQL'],
-    type: 'placement',
-    status: 'Concept',
-    github: '',
-    demo: '',
-  },
-  {
-    number: '03',
     title: 'Job Finder for Unskilled & Semi-Skilled Workers',
     description: 'A mobile job-finding platform designed for workers in Nepal, connecting worker profiles and preferences with employers and job opportunities. Includes a web-based admin dashboard.',
     tags: ['Flutter', 'Dart', 'Firebase', 'React'],
