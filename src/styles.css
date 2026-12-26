@@ -162,6 +162,9 @@ footer p{font-size:13px;color:#c1c9d8;margin:8px 0 3px}
 footer small{color:var(--muted);font-size:12px}
 .compact span,.compact a,.back-top{width:32px;height:32px;display:grid;place-items:center;border:1px solid var(--border);border-radius:8px}
 .back-top{color:var(--accent)}
+.footer-credit{display:flex;justify-content:center;align-items:center;gap:5px;margin-top:24px;color:var(--muted);font-size:14px;text-align:center}
+.footer-credit a{color:#a5a6ff}
+.footer-credit a:hover{color:var(--accent)}
 @media(max-width:900px){
   .hero{gap:24px;padding-block:72px}
   .about-grid,.contact-grid{gap:28px}
@@ -186,6 +189,7 @@ footer small{color:var(--muted);font-size:12px}
   .project-info p{min-height:0}
   .footer-inner{align-items:flex-start;flex-direction:column}
   .footer-right{width:100%}
+  .footer-credit{flex-wrap:wrap;font-size:12px}
 }
 @media(max-width:460px){
   .skills-grid,.form-row{grid-template-columns:1fr}

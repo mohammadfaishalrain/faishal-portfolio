@@ -128,7 +128,7 @@ function Contact(){
 function Footer(){
   return <footer><div className="container footer-inner"><div><a className="logo footer-logo" href="#home">MF<span>.</span></a><p>Designed &amp; Built by Mohammad Faishal Rain.</p><small>© {new Date().getFullYear()} Mohammad Faishal Rain.</small></div>
     <div className="footer-right"><SocialLinks compact/><a className="back-top" href="#home" aria-label="Back to top"><ChevronUp size={19}/></a></div>
-  </div></footer>
+  </div><div className="container footer-credit"><span>© {new Date().getFullYear()} Mohammad Faishal Rain · Designed with care ·</span><a href="#home">Back to top ↑</a></div></footer>
 }
 export default function App(){return <><Navbar/><main><Hero/><About/><Skills/><Certificates/><Projects/><Contact/></main><Footer/></>}
 
