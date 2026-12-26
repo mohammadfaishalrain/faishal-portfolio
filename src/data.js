@@ -2,14 +2,14 @@ export const profile = {
   name: 'Mohammad Faishal Rain',
   // Contact details are editable. Empty values are displayed as unconfigured.
   email: 'mohammadfaishal112@gmail.com',
-  phone: '9708686670',
+  phone: '+9779708686670',
   socials: {
     LinkedIn: 'Mohammad Faishal Rain',
     GitHub: 'https://github.com/mohammadfaishalrain',
     Facebook: 'https://www.facebook.com/share/1ALyRi9UTZ/?mibextid=wwXIfr',
     Instagram: 'https://www.instagram.com/mohammadfaishalrain1?jplx=MWp0eXo2czF5M2hxZw%3D%3D&utm_source=qr',
     YouTube: 'https://youtube.com/@mohammadfaishalrain-07?si=GJMoJZVZXOh1VRbF',
-    WhatsApp: 'https://wa.me/919708686670',
+    WhatsApp: 'https://wa.me/9779708686670',
   },
 };
 
