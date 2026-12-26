@@ -44,4 +44,14 @@ export const projects = [
     github: '',
     demo: '',
   },
+  {
+    number: '03',
+    title: 'Job Finder for Unskilled & Semi-Skilled Workers',
+    description: 'A mobile job-finding platform designed for workers in Nepal, connecting worker profiles and preferences with employers and job opportunities. Includes a web-based admin dashboard.',
+    tags: ['Flutter', 'Dart', 'Firebase', 'React'],
+    type: 'placement',
+    status: 'Active development',
+    github: 'https://github.com/mohammadfaishalrain/mohammadfaishalrain--Job-Finder-Mobile-Application-for-Unskilled-and-Semi-Skilled-Workers',
+    demo: '',
+  },
 ];
