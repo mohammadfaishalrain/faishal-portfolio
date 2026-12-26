@@ -65,7 +65,7 @@ function About(){
   </div></section>
 }
 function Skills(){
-  return <section className="section" id="skills"><div className="container">
+  return <section className="section skills-section" id="skills"><div className="container">
     <SectionHeading index="02" label="TOOLKIT" title="Technical Skills" description="The technologies and tools I work with across the stack."/>
     <div className="skills-grid">{skills.map((s,i)=>{
       const Icon=skillIcons[s.icon];
